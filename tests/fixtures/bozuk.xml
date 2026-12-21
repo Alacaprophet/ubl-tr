@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Test faturası. Taraflar, numaralar ve tutarlar uydurmadır. -->
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
+  xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+  xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>TR1.2</cbc:CustomizationID>
+  <cbc:ProfileID>TEMELFATURA</cbc:ProfileID>
+  <cbc:ID>AB26000001</cbc:ID>
+  <cbc:CopyIndicator>false</cbc:CopyIndicator>
+  <cbc:UUID>ettn-yok</cbc:UUID>
+  <cbc:IssueDate>2026-12-18</cbc:IssueDate>
+  <cbc:IssueTime>14:30:00</cbc:IssueTime>
+  <cbc:InvoiceTypeCode>TEVKIFAT</cbc:InvoiceTypeCode>
+  <cbc:Note>Yalnız: Bin Dört Yüz On Altı Türk Lirası</cbc:Note>
+  <cbc:DocumentCurrencyCode>TRY</cbc:DocumentCurrencyCode>
+  <cbc:LineCountNumeric>2</cbc:LineCountNumeric>
+  
+  <cac:AccountingSupplierParty><cac:Party>
+        <cac:PartyIdentification><cbc:ID schemeID="VKN">1234567891</cbc:ID></cac:PartyIdentification>
+        <cac:PartyName><cbc:Name>Bozuk Firma</cbc:Name></cac:PartyName>
+        <cac:PostalAddress>
+          <cbc:StreetName>Örnek Sokak</cbc:StreetName>
+          <cbc:BuildingNumber>12</cbc:BuildingNumber>
+          <cbc:CitySubdivisionName>Kadıköy</cbc:CitySubdivisionName>
+          <cbc:CityName>İstanbul</cbc:CityName>
+          <cac:Country><cbc:Name>Türkiye</cbc:Name></cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyTaxScheme><cac:TaxScheme><cbc:Name>Kadıköy</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme>
+        <cac:Contact><cbc:ElectronicMail>fatura@example.com</cbc:ElectronicMail></cac:Contact>
+        
+      </cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party>
+        <cac:PartyIdentification><cbc:ID schemeID="TCKN">10000000146</cbc:ID></cac:PartyIdentification>
+        
+        <cac:PostalAddress>
+          <cbc:StreetName>Örnek Sokak</cbc:StreetName>
+          <cbc:BuildingNumber>12</cbc:BuildingNumber>
+          <cbc:CitySubdivisionName>Çankaya</cbc:CitySubdivisionName>
+          <cbc:CityName>Ankara</cbc:CityName>
+          <cac:Country><cbc:Name>Türkiye</cbc:Name></cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyTaxScheme><cac:TaxScheme><cbc:Name>Çankaya</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme>
+        <cac:Contact><cbc:ElectronicMail>fatura@example.com</cbc:ElectronicMail></cac:Contact>
+        <cac:Person><cbc:FirstName>Ayşe</cbc:FirstName><cbc:FamilyName>Yılmaz</cbc:FamilyName></cac:Person>
+      </cac:Party></cac:AccountingCustomerParty>
+  <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="TRY">62.00</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxableAmount currencyID="TRY">310.00</cbc:TaxableAmount>
+        <cbc:TaxAmount currencyID="TRY">62.00</cbc:TaxAmount>
+        <cbc:Percent>20</cbc:Percent>
+        <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+  
+  <cac:LegalMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="TRY">300.00</cbc:LineExtensionAmount>
+    <cbc:TaxExclusiveAmount currencyID="TRY">300.00</cbc:TaxExclusiveAmount>
+    <cbc:TaxInclusiveAmount currencyID="TRY">362.00</cbc:TaxInclusiveAmount>
+    <cbc:AllowanceTotalAmount currencyID="TRY">0.00</cbc:AllowanceTotalAmount>
+    <cbc:PayableAmount currencyID="TRY">362.00</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="C62">3</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="TRY">310.00</cbc:LineExtensionAmount>
+    
+    <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="TRY">62.00</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxableAmount currencyID="TRY">310.00</cbc:TaxableAmount>
+        <cbc:TaxAmount currencyID="TRY">62.00</cbc:TaxAmount>
+        <cbc:Percent>20</cbc:Percent>
+        <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+    <cac:Item><cbc:Name>Ürün</cbc:Name></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="TRY">100.00</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

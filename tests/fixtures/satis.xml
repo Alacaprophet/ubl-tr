@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Test faturası. Taraflar, numaralar ve tutarlar uydurmadır. -->
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2"
+  xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+  xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:UBLVersionID>2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>TR1.2</cbc:CustomizationID>
+  <cbc:ProfileID>TEMELFATURA</cbc:ProfileID>
+  <cbc:ID>ABC2026000000001</cbc:ID>
+  <cbc:CopyIndicator>false</cbc:CopyIndicator>
+  <cbc:UUID>f47ac10b-58cc-4372-a567-0e02b2c3d479</cbc:UUID>
+  <cbc:IssueDate>2026-12-18</cbc:IssueDate>
+  <cbc:IssueTime>14:30:00</cbc:IssueTime>
+  <cbc:InvoiceTypeCode>SATIS</cbc:InvoiceTypeCode>
+  <cbc:Note>Yalnız: Bin Dört Yüz On Altı Türk Lirası</cbc:Note>
+  <cbc:DocumentCurrencyCode>TRY</cbc:DocumentCurrencyCode>
+  <cbc:LineCountNumeric>2</cbc:LineCountNumeric>
+  <cac:AdditionalDocumentReference>
+    <cbc:ID>f47ac10b-58cc-4372-a567-0e02b2c3d479</cbc:ID>
+    <cbc:IssueDate>2026-12-18</cbc:IssueDate>
+    <cbc:DocumentType>XSLT</cbc:DocumentType>
+    <cac:Attachment><cbc:EmbeddedDocumentBinaryObject characterSetCode="UTF-8" encodingCode="Base64" filename="ABC2026000000001.xslt" mimeCode="application/xml">PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHhzbDpzdHlsZXNoZWV0IHZl
+cnNpb249IjEuMCIgeG1sbnM6eHNsPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L1hTTC9UcmFuc2Zv
+cm0iCiAgeG1sbnM6aW52PSJ1cm46b2FzaXM6bmFtZXM6c3BlY2lmaWNhdGlvbjp1Ymw6c2NoZW1h
+OnhzZDpJbnZvaWNlLTIiCiAgeG1sbnM6Y2JjPSJ1cm46b2FzaXM6bmFtZXM6c3BlY2lmaWNhdGlv
+bjp1Ymw6c2NoZW1hOnhzZDpDb21tb25CYXNpY0NvbXBvbmVudHMtMiI+CiAgPHhzbDpvdXRwdXQg
+bWV0aG9kPSJodG1sIiBlbmNvZGluZz0iVVRGLTgiLz4KICA8eHNsOnRlbXBsYXRlIG1hdGNoPSIv
+Ij4KICAgIDxodG1sPjxib2R5PjxoMT5PUk5FSyBTQUJMT048L2gxPjxwIGlkPSJubyI+PHhzbDp2
+YWx1ZS1vZiBzZWxlY3Q9Ii9pbnY6SW52b2ljZS9jYmM6SUQiLz48L3A+PC9ib2R5PjwvaHRtbD4K
+ICA8L3hzbDp0ZW1wbGF0ZT4KPC94c2w6c3R5bGVzaGVldD4K
+</cbc:EmbeddedDocumentBinaryObject></cac:Attachment>
+  </cac:AdditionalDocumentReference>
+  <cac:AccountingSupplierParty><cac:Party>
+        <cac:PartyIdentification><cbc:ID schemeID="VKN">1588139985</cbc:ID></cac:PartyIdentification>
+        <cac:PartyName><cbc:Name>Örnek Bilişim Ltd. Şti.</cbc:Name></cac:PartyName>
+        <cac:PostalAddress>
+          <cbc:StreetName>Örnek Sokak</cbc:StreetName>
+          <cbc:BuildingNumber>12</cbc:BuildingNumber>
+          <cbc:CitySubdivisionName>Kadıköy</cbc:CitySubdivisionName>
+          <cbc:CityName>İstanbul</cbc:CityName>
+          <cac:Country><cbc:Name>Türkiye</cbc:Name></cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyTaxScheme><cac:TaxScheme><cbc:Name>Kadıköy</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme>
+        <cac:Contact><cbc:ElectronicMail>fatura@example.com</cbc:ElectronicMail></cac:Contact>
+        
+      </cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party>
+        <cac:PartyIdentification><cbc:ID schemeID="TCKN">10000000146</cbc:ID></cac:PartyIdentification>
+        
+        <cac:PostalAddress>
+          <cbc:StreetName>Örnek Sokak</cbc:StreetName>
+          <cbc:BuildingNumber>12</cbc:BuildingNumber>
+          <cbc:CitySubdivisionName>Çankaya</cbc:CitySubdivisionName>
+          <cbc:CityName>Ankara</cbc:CityName>
+          <cac:Country><cbc:Name>Türkiye</cbc:Name></cac:Country>
+        </cac:PostalAddress>
+        <cac:PartyTaxScheme><cac:TaxScheme><cbc:Name>Çankaya</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme>
+        <cac:Contact><cbc:ElectronicMail>fatura@example.com</cbc:ElectronicMail></cac:Contact>
+        <cac:Person><cbc:FirstName>Ayşe</cbc:FirstName><cbc:FamilyName>Yılmaz</cbc:FamilyName></cac:Person>
+      </cac:Party></cac:AccountingCustomerParty>
+  <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="TRY">236.00</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxableAmount currencyID="TRY">1180.00</cbc:TaxableAmount>
+        <cbc:TaxAmount currencyID="TRY">236.00</cbc:TaxAmount>
+        <cbc:Percent>20</cbc:Percent>
+        <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+  
+  <cac:LegalMonetaryTotal>
+    <cbc:LineExtensionAmount currencyID="TRY">1180.00</cbc:LineExtensionAmount>
+    <cbc:TaxExclusiveAmount currencyID="TRY">1180.00</cbc:TaxExclusiveAmount>
+    <cbc:TaxInclusiveAmount currencyID="TRY">1416.00</cbc:TaxInclusiveAmount>
+    <cbc:AllowanceTotalAmount currencyID="TRY">0.00</cbc:AllowanceTotalAmount>
+    <cbc:PayableAmount currencyID="TRY">1416.00</cbc:PayableAmount>
+  </cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="C62">2</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="TRY">1000.00</cbc:LineExtensionAmount>
+    
+    <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="TRY">200.00</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxableAmount currencyID="TRY">1000.00</cbc:TaxableAmount>
+        <cbc:TaxAmount currencyID="TRY">200.00</cbc:TaxAmount>
+        <cbc:Percent>20</cbc:Percent>
+        <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+    <cac:Item><cbc:Name>Yazılım lisansı</cbc:Name></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="TRY">500.00</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine><cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="HUR">1</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="TRY">180.00</cbc:LineExtensionAmount>
+    <cac:AllowanceCharge><cbc:ChargeIndicator>false</cbc:ChargeIndicator><cbc:Amount currencyID="TRY">20.00</cbc:Amount></cac:AllowanceCharge>
+    <cac:TaxTotal>
+      <cbc:TaxAmount currencyID="TRY">36.00</cbc:TaxAmount>
+      <cac:TaxSubtotal>
+        <cbc:TaxableAmount currencyID="TRY">180.00</cbc:TaxableAmount>
+        <cbc:TaxAmount currencyID="TRY">36.00</cbc:TaxAmount>
+        <cbc:Percent>20</cbc:Percent>
+        <cac:TaxCategory><cac:TaxScheme><cbc:Name>KDV</cbc:Name><cbc:TaxTypeCode>0015</cbc:TaxTypeCode></cac:TaxScheme></cac:TaxCategory>
+      </cac:TaxSubtotal>
+    </cac:TaxTotal>
+    <cac:Item><cbc:Name>Kurulum hizmeti</cbc:Name></cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="TRY">200.00</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

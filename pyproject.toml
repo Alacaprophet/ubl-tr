@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ubl-tr"
+version = "0.1.0"
+description = "e-Fatura ve e-Arşiv (UBL-TR) XML okuma, kontrol ve HTML görüntüleme. Fatura no, ETTN, VKN/TCKN ve toplam kontrolleri."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Dea Teknoloji"}]
+dependencies = ["tr-validators>=0.1"]
+keywords = [
+    "e-fatura", "efatura", "e-arsiv", "ubl", "ubl-tr", "ubl 2.1", "gib",
+    "fatura", "invoice", "xml", "xslt", "turkey", "einvoice",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Turkish",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Office/Business :: Financial :: Accounting",
+    "Topic :: Text Processing :: Markup :: XML",
+]
+
+[project.optional-dependencies]
+html = ["lxml>=4.9"]
+
+[project.scripts]
+ubl-tr = "ubl_tr.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/Alacaprophet/ubl-tr"
+Issues = "https://github.com/Alacaprophet/ubl-tr/issues"
+Changelog = "https://github.com/Alacaprophet/ubl-tr/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
