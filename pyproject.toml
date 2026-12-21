@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "e-Fatura ve e-Arşiv (UBL-TR) XML okuma, kontrol ve HTML görüntüleme. Fatura no, ETTN, VKN/TCKN ve toplam kontrolleri."
 readme = "README.md"
 license = {text = "MIT"}
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{name = "Dea Teknoloji"}]
 dependencies = ["tr-validators>=0.1"]
 keywords = [
