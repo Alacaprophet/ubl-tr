@@ -14,6 +14,7 @@ import sys
 from decimal import Decimal
 
 from . import FaturaOkunamadi, __version__, html, kontrol_et, oku
+from ._console import setup_stdio
 
 
 def _oku(yol):
@@ -92,6 +93,7 @@ def cmd_xslt(args):
 
 
 def main(argv=None):
+    setup_stdio()
     p = argparse.ArgumentParser(prog="ubl-tr", description="e-Fatura / e-Arşiv (UBL-TR) araçları")
     p.add_argument("--version", action="version", version="%(prog)s " + __version__)
     sub = p.add_subparsers(dest="komut")

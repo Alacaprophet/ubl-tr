@@ -11,7 +11,7 @@ from .kontrol import Bulgu, kontrol_et
 from .model import Fatura, Satir, Taraf, Vergi
 from .okuyucu import FaturaOkunamadi, oku
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "oku", "kontrol_et", "html", "basit_html", "FaturaOkunamadi",

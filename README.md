@@ -27,7 +27,12 @@ $ ubl-tr html fatura.xml -o fatura.html
 ```bash
 pip install ubl-tr            # okuma ve kontrol, tek bağımlılık tr-validators
 pip install "ubl-tr[html]"    # gömülü XSLT ile HTML görüntü için lxml de kurar
+pipx install "ubl-tr[html]"   # sadece komut satırı aracı için
 ```
+
+Windows, macOS ve Linux'ta çalışır. `pip install` sonrası `ubl-tr` komutu
+bulunamıyorsa (Windows'ta sık olur, pip komutu PATH'te olmayan bir klasöre koyar)
+`python -m ubl_tr ozet fatura.xml` yazın ya da [pipx](https://pipx.pypa.io/) ile kurun.
 
 ## Kullanım
 

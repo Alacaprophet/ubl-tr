@@ -22,3 +22,22 @@ jobs:
       - run: pip install tr-validators || pip install "tr-validators @ git+https://github.com/Alacaprophet/tr-validators#subdirectory=python"
       - run: pip install -e ".${{ matrix.extras }}" pytest
       - run: pytest -v
+
+  # Windows'ta gerçek kullanım: pip ile kur, komutu çalıştır, çıktıyı dosyaya yönlendir
+  # (yönlendirilmiş çıktıda Python eski kod sayfasını kullanır; Türkçe karakter çökmemeli)
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[html]" pytest
+      - run: pytest -q
+      - name: Kurulu komutu dene
+        shell: bash
+        run: |
+          printf 'config system global\n    set hostname "Şube-İzmir"\nend\n' > şube.conf
+          ubl-tr ozet tests/fixtures/satis.xml > ozet.txt
+          ubl-tr html tests/fixtures/satis.xml -o fatura.html
+          grep -q "ABC2026000000001" ozet.txt

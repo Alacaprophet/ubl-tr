@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ubl-tr"
-version = "0.1.0"
+version = "0.1.1"
 description = "e-Fatura ve e-Arşiv (UBL-TR) XML okuma, kontrol ve HTML görüntüleme. Fatura no, ETTN, VKN/TCKN ve toplam kontrolleri."
 readme = "README.md"
 license = {text = "MIT"}
